@@ -1,2 +1,2 @@
-# sifr.com
+# sifr.com ( wanted name for my domain)
 Local LLM runner with future potential to do whatever Will of AG. Name for my solo Game studio aswell ..Founded by Aakshit Ghimirey, Added to GitHub in 30th November .Insta handlename sifr.Thought of the name wayyyy before. Aug or Sept 2026 ig
